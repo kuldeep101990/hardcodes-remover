@@ -1,0 +1,40 @@
+{
+  "name": "@ideepkaushik/hardcodes-remover",
+"repository": {
+  "type": "git",
+  "url": "https://github.com/kuldeep101990/hardcodes-remover.git"
+},
+  "version": "0.0.4",
+  "description": "An Angular component that replaces hardcoded text with variables",
+  "author": "Kuldeep kaushik <privatelkaushik3512@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/common": "^14.1.0",
+    "@angular/core": "^14.1.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0",
+    "typescript": "4.8",
+    "prismjs": "^1.29.0"
+  },
+  "module": "fesm2015/ideepkaushik-hardcodes-remover.mjs",
+  "es2020": "fesm2020/ideepkaushik-hardcodes-remover.mjs",
+  "esm2020": "esm2020/ideepkaushik-hardcodes-remover.mjs",
+  "fesm2020": "fesm2020/ideepkaushik-hardcodes-remover.mjs",
+  "fesm2015": "fesm2015/ideepkaushik-hardcodes-remover.mjs",
+  "typings": "index.d.ts",
+  "exports": {
+    "./package.json": {
+      "default": "./package.json"
+    },
+    ".": {
+      "types": "./index.d.ts",
+      "esm2020": "./esm2020/ideepkaushik-hardcodes-remover.mjs",
+      "es2020": "./fesm2020/ideepkaushik-hardcodes-remover.mjs",
+      "es2015": "./fesm2015/ideepkaushik-hardcodes-remover.mjs",
+      "node": "./fesm2015/ideepkaushik-hardcodes-remover.mjs",
+      "default": "./fesm2020/ideepkaushik-hardcodes-remover.mjs"
+    }
+  },
+  "sideEffects": false
+}
